@@ -6,6 +6,6 @@ Each component should define CSS variables for each of the styles used in that c
 
 ### Style Input Attributes
 
-In general each component should expose, as [HostBindings](https://angular.io/api/core/HostBinding), [Inputs](https://angular.io/api/core/Input) for each of the local css variables used in styling the component. The attribute name should be camel 
+In general each component should expose, as [HostBindings](https://angular.io/api/core/HostBinding), [Inputs](https://angular.io/api/core/Input) for each of the local css variables used in styling the component. The attribute name should be camel case
 
 **Example:** Given the css variable `--bottom-nav-padding`, the corresponding Input should be named `bottomNavPadding`
