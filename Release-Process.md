@@ -2,7 +2,7 @@
 * Update ChangeLog.md file.
 * Ensure proper version in `./package.json` and `./projects/wvr-elements/package.json`.
 * Merge sprint into master branch.
-* Close all issues from the sprint.
+* Close all issues from the sprint and archive the closed issues on the project board.
 * Cut new release from master branch on Github.
 * Run `npm run build:docker`.
 * Run `npm run publish:docker`.
