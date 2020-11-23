@@ -4,6 +4,7 @@
 * Merge sprint into master branch.
 * Close all issues from the sprint and archive the closed issues on the project board.
 * Cut new release from master branch on Github.
+* Ensure the DOCKER_SERVER variable is set using `npm config set` command.
 * Run `npm run build:docker`.
 * Run `npm run publish:docker`.
 * Run `npm run publish:npm`.
