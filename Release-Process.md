@@ -8,5 +8,6 @@
 * Run `npm run build:docker`.
 * Run `npm run publish:docker`.
 * Run `npm run publish:npm`.
+* Request deployment of the new docker tag from application deployment.
 
 
