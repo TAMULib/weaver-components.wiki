@@ -3,6 +3,7 @@
 * Ensure proper version in `./package.json` and `./projects/wvr-elements/package.json`.
 * Merge sprint into master branch.
 * Close all issues from the sprint and archive the closed issues on the project board.
+* Ensure version is correct in both `package.json` and `projects/wvr-elements/package.json`
 * Cut new release from master branch on Github.
 * Ensure the DOCKER_SERVER variable is set using `npm config set` command.
 * Run `npm run build:docker`.
