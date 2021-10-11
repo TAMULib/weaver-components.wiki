@@ -8,7 +8,7 @@
 * Ensure the DOCKER_SERVER variable is set using `npm config set` command. Sometimes this doesn't work and you'll need to set this manually in `./package.json` The value should be everything up-to but not including the colon.
 * Run `npm run build:docker`.
 * Run `npm run publish:docker`.
-* Make sure you're logged in to npm and have write access to the repo.
+* Make sure you're logged in to npm and have write access to the repo. `npm login`
 * Run `npm run publish:npm`.
 * Request deployment of the new docker tag from application deployment.
 
