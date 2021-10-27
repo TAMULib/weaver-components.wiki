@@ -1,7 +1,7 @@
 Welcome to the weaver-components wiki!
 
 * [[About Weaver Components|about-weaver-components]]
-* [[Principles behind a Component|principles-weaver-components]]
+* [[Principles behind a Component|Weaver-Component-Principles]]
 * [[Utilizing Components|utilize-weaver-components]]
   * [[Creating a Weaver Component|creating-weaver-components]]
   * [[Available Weaver Components|list-weaver-components]]
