@@ -6,7 +6,7 @@ For individuals seeking a more rigerous approach to development, consider utiliz
 
 You may find project-specific documentation for setting up the project, running local tests, or even extending the project by [checking out the Readme.md](https://github.com/TAMULib/weaver-components#readme) file found on [the project page](https://github.com/TAMULib/weaver-components).
 
-You may find a detailed break-down of the available components, as well live examples, on [the specifications page](https://tamulib.github.io/weaver-components/docs/usage/) (referred to as the Usage documentation).
+You may find a detailed break-down of the available components, as well live examples, on the [Weaver Components Examples](https://tamulib.github.io/weaver-components/docs/usage/) page.
 
 You may find [[a more generalized break-down of the project on this wiki|list-weaver-components]], including a simple break-down of the available components.
 
