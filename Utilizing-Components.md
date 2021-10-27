@@ -15,4 +15,4 @@ For this drop and go approach, check out the [Weaver Components Specification](h
 ## Advanced Functionality
 A _component_ is more than just an HTML element, it is also an an Angular Component. This means that each _component_ is exposed as an Angular Component via Typescript. More advanced customization and new features may be achieved by utilizing this.
 
-For this advanced Angular/Typescript approach, check out [the API Specification](https://tamulib.github.io/weaver-components/docs/development/).
+For this advanced Angular/Typescript approach, check out [the API Documentation](https://tamulib.github.io/weaver-components/docs/development/modules/WvrSharedModule.html).
