@@ -5,4 +5,4 @@ Welcome to the weaver-components wiki!
   * [[Creating a Weaver Component|creating-weaver-components]]
   * [[Available Weaver Components|Weaver-Components-List]]
   * [[Readme|https://github.com/TAMULib/weaver-components#readme]]
-  * [[Specification|https://tamulib.github.io/weaver-components/docs/]]
+  * [[Specifications|https://tamulib.github.io/weaver-components/docs/]]
