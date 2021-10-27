@@ -12,7 +12,15 @@ For example, a Weaver Alert Component (`<wvre-alert></wvre-alert>`) can be custo
 
 For this drop and go approach, check out the [Weaver Components Specification](https://tamulib.github.io/weaver-components/docs/usage/).
 
+Use a CDN and link to the appropriate JS and CSS files, such as:
+* `<script src="https://example.com/tl-components.js"></script>`
+* `<link rel="stylesheet" type="text/css" href="https://example.com/styles.css">`
+
 ## Advanced Functionality
 A _component_ is more than just an HTML element, it is also an an Angular Component. This means that each _component_ is exposed as an Angular Component via Typescript. More advanced customization and new features may be achieved by utilizing this.
 
 For this advanced Angular/Typescript approach, check out the [Weaver Components API Documentation](https://tamulib.github.io/weaver-components/docs/development/modules/WvrSharedModule.html).
+
+Use the NPM Registry to add the dependency to your project:
+* https://www.npmjs.com/package/@wvr/elements
+* `npm install @wvr/elements`
