@@ -10,7 +10,7 @@ For every _component_, configuration, customization, and control is done by addi
 
 For example, a Weaver Alert Component (`<wvre-alert></wvre-alert>`) can be customized to automatically be closed based on a period of time by appending the attribute `close-timer` onto the element as such: `<wvre-alert close-timer="5000"></wvre-alert>`.
 
-For this drop and go approach, check out the [Weaver Components Specification](https://tamulib.github.io/weaver-components/docs/usage/).
+For this drop and go approach, check out the [Weaver Components Usage Examples](https://tamulib.github.io/weaver-components/docs/usage/).
 
 Use a CDN and link to the appropriate JS and CSS files, such as:
 * `<script src="https://example.com/tl-components.js"></script>`
