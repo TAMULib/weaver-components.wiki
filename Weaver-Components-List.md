@@ -1,2 +1,2 @@
 The following is a simple list of each component with a short description and associated URLs.
-The most recent list is always available on the appropriate [Weaver Components Specification](https://tamulib.github.io/weaver-components/docs/usage/) and [Weaver Components API Documentation](https://tamulib.github.io/weaver-components/docs/development/modules/WvrSharedModule.html) pages.
+The most recent list is always available on the appropriate [Weaver Components Examples](https://tamulib.github.io/weaver-components/docs/usage/) and [Weaver Components API Documentation](https://tamulib.github.io/weaver-components/docs/development/modules/WvrSharedModule.html) pages.
