@@ -24,7 +24,7 @@ The most recent list is always available on the appropriate [Weaver Components U
 | :--- | --- |
 | About | Provide a distinct container, referred to as a "card", having a header, a body, and a footer. |
 | Element | `<wvre-card></wvre-card>` |
-| Usage Example |  |
+| Usage Example | https://tamulib.github.io/weaver-components/docs/usage/#WeaverCardDefault |
 | Specification | https://tamulib.github.io/weaver-components/docs/development/components/WvrCardComponent.html |
 
 ## Color Preview
