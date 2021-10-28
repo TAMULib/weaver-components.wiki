@@ -140,7 +140,7 @@ The most recent list is always available on the appropriate [Weaver Components U
 | Usage Example | https://tamulib.github.io/weaver-components/docs/usage/#WeaverTheme |
 | Specification | https://tamulib.github.io/weaver-components/docs/development/components/WvrThemeComponent.html |
 
-## Theme
+## WYSIWYG
 | | Description |
 | :--- | --- |
 | About | Provide a WYSIWYG editor. |
