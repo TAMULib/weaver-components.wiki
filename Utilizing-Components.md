@@ -1,4 +1,4 @@
-Weaver Components provides individual elements that are simply called a _component_.
+Weaver Components provide individual elements that are simply called a _component_.
 
 A _component_ may be presented as an HTML element, but do not be confused, it is more than just an HTML element.
 Each _component_ exists as an entity onto itself. It has its own life-cycle and operates independently of all other elements. When any given _component_ gets dropped onto a page, it will immediately begin being processed until it becomes a fully generated HTML element. Because of this independence it may even be possible to drop any _component_ onto a different project, such as **AngularJs** or **Drupal**.
