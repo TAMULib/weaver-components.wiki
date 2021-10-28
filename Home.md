@@ -1,7 +1,7 @@
 Welcome to the weaver-components wiki!
 
 * [[About Weaver Components|about-weaver-components]]
-* [[Creating a Weaver Component|creating-weaver-components]]
+* [[Creating Weaver Components|creating-weaver-components]]
 * [[Utilizing Components|utilizing-components]]
   * [[Available Weaver Components|weaver-components-list]]
   * [[Readme|https://github.com/TAMULib/weaver-components#readme]]
