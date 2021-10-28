@@ -13,7 +13,7 @@ For example, a Weaver Alert Component (`<wvre-alert></wvre-alert>`) can be custo
 For this drop and go approach, check out the [Weaver Components Usage Examples](https://tamulib.github.io/weaver-components/docs/usage/).
 
 Use a CDN and link to the appropriate JS and CSS files, such as:
-* `<script src="https://example.com/tl-components.js"></script>`
+* `<script src="https://example.com/weaver-components.js"></script>`
 * `<link rel="stylesheet" type="text/css" href="https://example.com/styles.css">`
 
 ## Advanced Functionality
