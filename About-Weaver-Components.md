@@ -8,6 +8,6 @@ You may find project-specific documentation for setting up the project, running 
 
 You may find a detailed break-down of the available components, as well live examples, on the [Weaver Components Usage Examples](https://tamulib.github.io/weaver-components/docs/usage/) page.
 
-You may find [[a more generalized break-down of the project on this wiki|list-weaver-components]], including a simple break-down of the available components.
+You may find [[a more generalized break-down of the project on this wiki|Weaver-Components-List]], including a simple break-down of the available components.
 
 You may find the Node package for this project available at the [`@wvr/elements` npmjs package registry](https://www.npmjs.com/package/@wvr/elements).
