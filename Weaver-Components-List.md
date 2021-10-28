@@ -42,6 +42,7 @@ The most recent list is always available on the appropriate [Weaver Components U
 | Element | `<wvre-dropdown></wvre-dropdown>` |
 | Usage Example | https://tamulib.github.io/weaver-components/docs/usage/#WeaverDropdownDefault |
 | Specification | https://tamulib.github.io/weaver-components/docs/development/components/WvrDropdownComponent.html |
+| See Also | https://getbootstrap.com/docs/4.0/components/dropdowns/ |
 
 ## Footer
 | | Description |
