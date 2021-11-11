@@ -1,4 +1,4 @@
-Weaver Components provides a collection of custom HTML elements that represent a toolkit of dynamically renderred HTML markup, CSS Styles, and effects. This toolkit may be made available to a given project either via a CDN URL, directly attached as a Javascript file and CSS stylsheets, or via a project dependency. Such elements may be dropped directly onto a page utilizing Weaver Components and they shall be immediately renderred as appropriate. 
+Weaver Components provides a collection of custom HTML elements that represent a toolkit of dynamically renderred HTML markup, CSS Styles, and effects. This toolkit may be made available to a given project either via a CDN URL, directly attached as a Javascript file and CSS stylsheet, or via a project dependency. Such elements may be dropped directly onto a page utilizing Weaver Components and they shall be immediately renderred as appropriate. 
 
 For individuals seeking a drop and go components approach, utilizing the CDN is a simple and easy way to get started. Just drop in the appropriate markup to include the CDN Javascript and CSS styles file and start adding components.
 
