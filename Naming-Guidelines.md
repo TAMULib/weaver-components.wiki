@@ -2,7 +2,7 @@
 
 Each component should define CSS variables for each of the styles used in that component. These variables should be named for the section of the component which they effect, and the particular style to which they are applied. Each name should be expressed in kabob case.
 
-**Example:** Given a section a component referred to as 'Title Row', the variable used to style the `background` css attribute should be: `title-row-background`
+**Example:** Given a section component referred to as 'Title Row', the variable used to style the `background` CSS attribute should be: `title-row-background`
 
 ### Style Input Attributes
 
