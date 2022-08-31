@@ -7,3 +7,4 @@ Welcome to the weaver-components wiki!
   * [[Readme|https://github.com/TAMULib/weaver-components#readme]]
   * [[Specifications|https://tamulib.github.io/weaver-components/docs/development/modules/WvrSharedModule.html]]
   * [[Usage Examples|https://tamulib.github.io/weaver-components/docs/usage/]]
+* [[Accessibility Scanning|accessibility-scanning]]
